@@ -1,0 +1,5 @@
+C: Como ciudadano residente en la Comuna 4, quiero registrar con fotografías y ubicación GPS el estado de una obra de malla vial abandonada, para alertar a la veeduría local y exigir la reactivación del contrato.
+Como líder comunitario, quiero consultar de forma fácil el presupuesto asignado y los contratistas de los parques del barrio, para verificar que los recursos públicos se están invirtiendo correctamente.
+Como veedor ciudadano, quiero generar y enviar automáticamente un derecho de petición a la Alcaldía de Bucaramanga por la no ejecución de un programa social, para cumplir con los requisitos legales de solicitud de información.
+Como usuario de la plataforma, quiero recibir notificaciones en mi correo cuando la veeduría publique un nuevo informe o cite a una audiencia pública, para mantenerme informado y participar en las decisiones del sector.
+Como miembro de la Junta de Acción Comunal, quiero visualizar en un mapa de calor los reportes de cortes de energía o agua en mi localidad, para consolidar una queja formal ante las entidades de control.

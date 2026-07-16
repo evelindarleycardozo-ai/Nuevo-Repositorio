@@ -1,0 +1,20 @@
+Iteración - Semana 10
+
+1. ¿Qué 2 tareas del backlog harías primero?
+
+- Reporte de obras públicas inconclusas.
+- Transparencia en contratación local.
+
+2. ¿Por qué son las más importantes?
+
+Estas dos tareas son las más importantes porque permiten a los ciudadanos reportar problemas de obras públicas y consultar información sobre los recursos invertidos en su comunidad. Son funcionalidades fundamentales para promover la participación ciudadana y la transparencia desde las primeras versiones de la plataforma.
+
+3. ¿Qué significa para ti que una tarea esté “terminada”?
+
+Una tarea está terminada cuando cumple con los requisitos solicitados, funciona correctamente y está lista para ser utilizada por los usuarios.
+
+4. Definición simple de terminado
+
+- La funcionalidad funciona correctamente.
+- Fue probada y no presenta errores.
+- El código quedó registrado en Git con su respectivo commit.

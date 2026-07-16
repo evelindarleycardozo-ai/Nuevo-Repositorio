@@ -1,0 +1,13 @@
+Automatización - Semana 10
+
+1. ¿Qué evento activa el flujo?
+
+Evento: Se registra un nuevo reporte de una obra pública inconclusa en la plataforma.
+
+2. ¿Qué mensaje se enviaría a Telegram?
+
+Mensaje: "Nuevo reporte ciudadano recibido. Ingresa al sistema para revisarlo y darle seguimiento."
+
+3. ¿Qué información no debería enviarse por seguridad?
+
+No deben enviarse nombres completos, documentos de identidad, direcciones, números de teléfono, correos electrónicos, contraseñas, coordenadas GPS exactas ni cualquier otro dato personal o sensible de los ciudadanos.
