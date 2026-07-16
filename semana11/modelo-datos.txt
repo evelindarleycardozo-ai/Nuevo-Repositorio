@@ -1,0 +1,29 @@
+Modelo de Datos - Plataforma Comunitaria
+
+Entidad: Reporte
+
+Campos principales:
+
+* id
+* titulo
+* descripcion
+* fotografia
+* ubicacion_gps
+* fecha
+* estado
+
+Propósito:
+Guardar los reportes realizados por los ciudadanos sobre obras públicas, fallas en servicios o problemas de la comunidad para facilitar su seguimiento.
+
+Entidad: Usuario
+
+Campos principales:
+
+* id
+* nombre
+* correo_electronico
+* rol
+* fecha_registro
+
+Propósito:
+Registrar la información básica de los usuarios que utilizan la plataforma para reportar incidencias, consultar información y recibir notificaciones.
